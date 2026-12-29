@@ -13,7 +13,7 @@ Language support for [VASP](https://www.vasp.at/) input files — `INCAR`, `POSC
 - **Completion** for INCAR tags, logical values (`.TRUE. / .FALSE.`) and enum values (`ALGO`, `LREAL`, `PREC`, …)
 
 The extension ships no binary itself: it downloads the matching
-[`vasp-lsp`](https://github.com/ECHOUniverse/vasp-lsp) release for your platform
+[`vasp-lsp`](https://github.com/ekolyn/vasp-lsp) release for your platform
 (macOS arm64/x86_64, Linux x86_64/aarch64, Windows x86_64) on first use, or
 uses a `vasp-lsp` from your `PATH` / `lsp.vasp-lsp.binary.path` if present.
 
@@ -109,7 +109,7 @@ mapping in your settings.
 - Grammars live in separate repos (`tree-sitter-vasp-incar`,
   `tree-sitter-vasp-poscar`, `tree-sitter-vasp-kpoints`) and are pinned by
   `rev` in `extension.toml`.
-- The language server is [`vasp-lsp`](https://github.com/ECHOUniverse/vasp-lsp)
+- The language server is [`vasp-lsp`](https://github.com/ekolyn/vasp-lsp)
   (Rust, tower-lsp-server), also usable from other editors.
 - Local debug: `zed: install dev extension` on this directory, then watch
   `zed --foreground` logs. `cargo check --target wasm32-wasip2` type-checks

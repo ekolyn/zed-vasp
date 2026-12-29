@@ -13,7 +13,7 @@
 - **补全**：INCAR tag、逻辑值（`.TRUE. / .FALSE.`）与枚举值（`ALGO`、`LREAL`、`PREC`……）
 
 扩展自身不携带二进制：首次使用时自动为你的平台（macOS arm64/x86_64、Linux x86_64/aarch64、Windows x86_64）下载对应的
-[`vasp-lsp`](https://github.com/ECHOUniverse/vasp-lsp) 预编译版本；如果你的 `PATH` 中已有 `vasp-lsp`，或通过
+[`vasp-lsp`](https://github.com/ekolyn/vasp-lsp) 预编译版本；如果你的 `PATH` 中已有 `vasp-lsp`，或通过
 `lsp.vasp-lsp.binary.path` 指定了本地二进制，则直接使用。
 
 ## 重要：开启 inlay hints
@@ -94,7 +94,7 @@ Direct                                       ╵ Position mode
 ## 开发
 
 - grammar 维护在独立仓库（`tree-sitter-vasp-incar`、`tree-sitter-vasp-poscar`、`tree-sitter-vasp-kpoints`），在 `extension.toml` 中以 `rev` 锁定。
-- 语言服务器为 [`vasp-lsp`](https://github.com/ECHOUniverse/vasp-lsp)（Rust，tower-lsp-server），也可用于其他编辑器。
+- 语言服务器为 [`vasp-lsp`](https://github.com/ekolyn/vasp-lsp)（Rust，tower-lsp-server），也可用于其他编辑器。
 - 本地调试：对本目录执行 `zed: install dev extension`，用 `zed --foreground` 查看日志；`cargo check --target wasm32-wasip2` 可类型检查胶水层。
 
 [MITNC-1.1](LICENSE) 许可。
