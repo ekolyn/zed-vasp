@@ -1,7 +1,5 @@
 # VASP
 
-[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
-
 [English](README.md) | **简体中文**
 
 面向 [Zed](https://zed.dev) 编辑器的 [VASP](https://www.vasp.at/) 输入文件（`INCAR`、`POSCAR`、`KPOINTS`、`CONTCAR`）语言支持扩展。
@@ -97,4 +95,4 @@ Direct                                       ╵ Position mode
 - 语言服务器为 [`vasp-lsp`](https://github.com/ekolyn/vasp-lsp)（Rust，tower-lsp-server），也可用于其他编辑器。
 - 本地调试：对本目录执行 `zed: install dev extension`，用 `zed --foreground` 查看日志；`cargo check --target wasm32-wasip2` 可类型检查胶水层。
 
-[MITNC-1.1](LICENSE) 许可。
+MIT 许可。
